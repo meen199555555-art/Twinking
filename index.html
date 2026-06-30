@@ -70,7 +70,7 @@
             border-radius: 6px;
             box-sizing: border-box;
             font-family: 'Kanit', sans-serif;
-            font-size: 16px !important; /* ล็อกขนาด 16px ป้องกันมือถือซูมเข้าอัตโนมัติ */
+            font-size: 16px !important;
         }
 
         .submit-btn {
@@ -141,7 +141,7 @@
 
 <div class="container">
     <div class="header">
-        <h1>⚽ กิจกรรมทายผลรอบแบ่งกลุ่ม</h1>
+        <h1>⚽ กิจกรรมทายผลฟุตบอลโลก 2026</h1>
         <p>ร่วมสนุกทายผลเพื่อลุ้นรับรางวัล!</p>
     </div>
 
@@ -157,80 +157,84 @@
         </div>
 
         <div style="width: 100%; margin: 25px 0; text-align: center;">
-            <img src="2.jpg" alt="กิจกรรมทายผล" style="width: 100%; max-width: 100%; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+            <img src="3.jpg" alt="กิจกรรมทายผล" style="width: 100%; max-width: 100%; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
         </div>
 
         <hr style="border: 0; border-top: 1px solid #dee2e6; margin: 25px 0;">
-        <h3 style="margin-bottom: 15px; font-size: 18px;">ทายผลทีมที่จะได้ 9 คะแนนในรอบแบ่งกลุ่ม 🏆</h3>
+        <h3 style="margin-bottom: 15px; font-size: 18px;">ทายผล 3 ทีมที่จะเข้ารอบ 8 ทีมสุดท้าย 🏆</h3>
 
+        <!-- ทีมที่ 1 -->
         <div class="form-group">
-            <label for="worldcup-team" style="font-weight: 600; margin-bottom: 8px; display: block;">เลือกทีมที่คุณต้องการทายผล (1 ทีม):</label>
-            <select id="worldcup-team" class="form-control" style="width: 100%; padding: 12px; border: 1px solid #dee2e6; border-radius: 6px; font-family: 'Kanit', sans-serif; background-color: #ffffff; color: #212529;" required>
-                <option value="" disabled selected>-- กรุณาเลือกประเทศ --</option>
-                
-                <optgroup label="เอเชีย (AFC)">
-                    <option value="กาตาร์">กาตาร์</option>
-                    <option value="เกาหลีใต้">เกาหลีใต้</option>
-                    <option value="ญี่ปุ่น">ญี่ปุ่น</option>
-                    <option value="ซาอุดีอาระเบีย">ซาอุดีอาระเบีย</option>
-                    <option value="ออสเตรเลีย">ออสเตรเลีย</option>
-                    <option value="อิหร่าน">อิหร่าน</option>
-                    <option value="อิรัก">อิรัก</option>
-                    <option value="อุซเบกิสถาน">อุซเบกิสถาน</option>
-                </optgroup>
-
+            <label for="worldcup-team-1" style="font-weight: 600; margin-bottom: 8px; display: block;">เลือกทีมที่ 1 :</label>
+            <select id="worldcup-team-1" class="form-control" style="width: 100%; padding: 12px; border: 1px solid #dee2e6; border-radius: 6px; font-family: 'Kanit', sans-serif; background-color: #ffffff; color: #212529;" required>
+                <option value="" disabled selected>-- เลือกประเทศที่ 1 --</option>
                 <optgroup label="ยุโรป (UEFA)">
-                    <option value="กรีซ">กรีซ</option>
-                    <option value="โครเอเชีย">โครเอเชีย</option>
-                    <option value="เซอร์เบีย">เซอร์เบีย</option>
-                    <option value="เดนมาร์ก">เดนมาร์ก</option>
-                    <option value="ตุรกี">ตุรกี</option>
-                    <option value="เนเธอร์แลนด์">เนเธอร์แลนด์</option>
-                    <option value="เบลเยียม">เบลเยียม</option>
-                    <option value="โปรตุเกส">โปรตุเกส</option>
-                    <option value="ฝรั่งเศส">ฝรั่งเศส</option>
-                    <option value="ยูเครน">ยูเครน</option>
-                    <option value="เยอรมนี">เยอรมนี</option>
-                    <option value="โรมาเนีย">โรมาเนีย</option>
-                    <option value="สเปน">สเปน</option>
-                    <option value="สวิตเซอร์แลนด์">สวิตเซอร์แลนด์</option>
-                    <option value="ออสเตรีย">ออสเตรีย</option>
-                    <option value="อิตาลี">อิตาลี</option>
-                    <option value="อังกฤษ">อังกฤษ</option>
+                    <option value="ฝรั่งเศส">ฝรั่งเศส</option><option value="สเปน">สเปน</option><option value="อังกฤษ">อังกฤษ</option><option value="เยอรมนี">เยอรมนี</option><option value="โปรตุเกส">โปรตุเกส</option><option value="เนเธอร์แลนด์">เนเธอร์แลนด์</option><option value="อิตาลี">อิตาลี</option><option value="เบลเยียม">เบลเยียม</option><option value="โครเอเชีย">โครเอเชีย</option><option value="เดนมาร์ก">เดนมาร์ก</option><option value="สวิตเซอร์แลนด์">สวิตเซอร์แลนด์</option><option value="ออสเตรีย">ออสเตรีย</option>
                 </optgroup>
-
                 <optgroup label="อเมริกาใต้ (CONMEBOL)">
-                    <option value="โคลอมเบีย">โคลอมเบีย</option>
-                    <option value="ชิลี">ชิลี</option>
-                    <option value="บราซิล">บราซิล</option>
-                    <option value="ปารากวัย">ปารากวัย</option>
-                    <option value="เปรู">เปรู</option>
-                    <option value="เวเนซุเอลา">เวเนซุเอลา</option>
-                    <option value="อาร์เจนตินา">อาร์เจนตินา</option>
-                    <option value="อุรุกวัย">อุรุกวัย</option>
+                    <option value="อาร์เจนตินา">อาร์เจนตินา</option><option value="บราซิล">บราซิล</option><option value="อุรุกวัย">อุรุกวัย</option><option value="โคลอมเบีย">โคลอมเบีย</option><option value="เอกวาดอร์">เอกวาดอร์</option>
                 </optgroup>
-
                 <optgroup label="อเมริกาเหนือ & กลาง (CONCACAF)">
-                    <option value="คอสตาริกา">คอสตาริกา</option>
-                    <option value="จาเมกา">จาเมกา</option>
-                    <option value="แคนาดา">แคนาดา</option>
-                    <option value="เม็กซิโก">เม็กซิโก</option>
-                    <option value="สหรัฐอเมริกา">สหรัฐอเมริกา</option>
-                    <option value="ฮอนดูรัส">ฮอนดูรัส</option>
+                    <option value="สหรัฐอเมริกา">สหรัฐอเมริกา</option><option value="เม็กซิโก">เม็กซิโก</option><option value="แคนาดา">แคนาดา</option><option value="ปานามา">ปานามา</option>
                 </optgroup>
-
+                <optgroup label="เอเชีย (AFC)">
+                    <option value="ญี่ปุ่น">ญี่ปุ่น</option><option value="เกาหลีใต้">เกาหลีใต้</option><option value="อิหร่าน">อิหร่าน</option><option value="ออสเตรเลีย">ออสเตรเลีย</option><option value="ซาอุดีอาระเบีย">ซาอุดีอาระเบีย</option>
+                </optgroup>
                 <optgroup label="แอฟริกา (CAF)">
-                    <option value="กานา">กานา</option>
-                    <option value="แคเมอรูน">แคเมอรูน</option>
-                    <option value="เซเนกัล">เซเนกัล</option>
-                    <option value="ตูนิเซีย">ตูนิเซีย</option>
-                    <option value="ไนจีเรีย">ไนจีเรีย</option>
-                    <option value="โมร็อกโก">โมร็อกโก</option>
-                    <option value="อียิปต์">อียิปต์</option>
-                    <option value="แอฟริกาใต้">แอฟริกาใต้</option>
-                    <option value="แอลจีเรีย">แอลจีเรีย</option>
+                    <option value="โมร็อกโก">โมร็อกโก</option><option value="เซเนกัล">เซเนกัล</option><option value="อียิปต์">อียิปต์</option><option value="ไนจีเรีย">ไนจีเรีย</option><option value="ตูนิเซีย">ตูนิเซีย</option>
                 </optgroup>
+                <optgroup label="โอเชียเนีย (OFC)">
+                    <option value="นิวซีแลนด์">นิวซีแลนด์</option>
+                </optgroup>
+            </select>
+        </div>
 
+        <!-- ทีมที่ 2 -->
+        <div class="form-group">
+            <label for="worldcup-team-2" style="font-weight: 600; margin-bottom: 8px; display: block;">เลือกทีมที่ 2 :</label>
+            <select id="worldcup-team-2" class="form-control" style="width: 100%; padding: 12px; border: 1px solid #dee2e6; border-radius: 6px; font-family: 'Kanit', sans-serif; background-color: #ffffff; color: #212529;" required>
+                <option value="" disabled selected>-- เลือกประเทศที่ 2 --</option>
+                <optgroup label="ยุโรป (UEFA)">
+                    <option value="ฝรั่งเศส">ฝรั่งเศส</option><option value="สเปน">สเปน</option><option value="อังกฤษ">อังกฤษ</option><option value="เยอรมนี">เยอรมนี</option><option value="โปรตุเกส">โปรตุเกส</option><option value="เนเธอร์แลนด์">เนเธอร์แลนด์</option><option value="อิตาลี">อิตาลี</option><option value="เบลเยียม">เบลเยียม</option><option value="โครเอเชีย">โครเอเชีย</option><option value="เดนมาร์ก">เดนมาร์ก</option><option value="สวิตเซอร์แลนด์">สวิตเซอร์แลนด์</option><option value="ออสเตรีย">ออสเตรีย</option>
+                </optgroup>
+                <optgroup label="อเมริกาใต้ (CONMEBOL)">
+                    <option value="อาร์เจนตินา">อาร์เจนตินา</option><option value="บราซิล">บราซิล</option><option value="อุรุกวัย">อุรุกวัย</option><option value="โคลอมเบีย">โคลอมเบีย</option><option value="เอกวาดอร์">เอกวาดอร์</option>
+                </optgroup>
+                <optgroup label="อเมริกาเหนือ & กลาง (CONCACAF)">
+                    <option value="สหรัฐอเมริกา">สหรัฐอเมริกา</option><option value="เม็กซิโก">เม็กซิโก</option><option value="แคนาดา">แคนาดา</option><option value="ปานามา">ปานามา</option>
+                </optgroup>
+                <optgroup label="เอเชีย (AFC)">
+                    <option value="ญี่ปุ่น">ญี่ปุ่น</option><option value="เกาหลีใต้">เกาหลีใต้</option><option value="อิหร่าน">อิหร่าน</option><option value="ออสเตรเลีย">ออสเตรเลีย</option><option value="ซาอุดีอาระเบีย">ซาอุดีอาระเบีย</option>
+                </optgroup>
+                <optgroup label="แอฟริกา (CAF)">
+                    <option value="โมร็อกโก">โมร็อกโก</option><option value="เซเนกัล">เซเนกัล</option><option value="อียิปต์">อียิปต์</option><option value="ไนจีเรีย">ไนจีเรีย</option><option value="ตูนิเซีย">ตูนิเซีย</option>
+                </optgroup>
+                <optgroup label="โอเชียเนีย (OFC)">
+                    <option value="นิวซีแลนด์">นิวซีแลนด์</option>
+                </optgroup>
+            </select>
+        </div>
+
+        <!-- ทีมที่ 3 -->
+        <div class="form-group">
+            <label for="worldcup-team-3" style="font-weight: 600; margin-bottom: 8px; display: block;">เลือกทีมที่ 3 :</label>
+            <select id="worldcup-team-3" class="form-control" style="width: 100%; padding: 12px; border: 1px solid #dee2e6; border-radius: 6px; font-family: 'Kanit', sans-serif; background-color: #ffffff; color: #212529;" required>
+                <option value="" disabled selected>-- เลือกประเทศที่ 3 --</option>
+                <optgroup label="ยุโรป (UEFA)">
+                    <option value="ฝรั่งเศส">ฝรั่งเศส</option><option value="สเปน">สเปน</option><option value="อังกฤษ">อังกฤษ</option><option value="เยอรมนี">เยอรมนี</option><option value="โปรตุเกส">โปรตุเกส</option><option value="เนเธอร์แลนด์">เนเธอร์แลนด์</option><option value="อิตาลี">อิตาลี</option><option value="เบลเยียม">เบลเยียม</option><option value="โครเอเชีย">โครเอเชีย</option><option value="เดนมาร์ก">เดนมาร์ก</option><option value="สวิตเซอร์แลนด์">สวิตเซอร์แลนด์</option><option value="ออสเตรีย">ออสเตรีย</option>
+                </optgroup>
+                <optgroup label="อเมริกาใต้ (CONMEBOL)">
+                    <option value="อาร์เจนตินา">อาร์เจนตินา</option><option value="บราซิล">บราซิล</option><option value="อุรุกวัย">อุรุกวัย</option><option value="โคลอมเบีย">โคลอมเบีย</option><option value="เอกวาดอร์">เอกวาดอร์</option>
+                </optgroup>
+                <optgroup label="อเมริกาเหนือ & กลาง (CONCACAF)">
+                    <option value="สหรัฐอเมริกา">สหรัฐอเมริกา</option><option value="เม็กซิโก">เม็กซิโก</option><option value="แคนาดา">แคนาดา</option><option value="ปานามา">ปานามา</option>
+                </optgroup>
+                <optgroup label="เอเชีย (AFC)">
+                    <option value="ญี่ปุ่น">ญี่ปุ่น</option><option value="เกาหลีใต้">เกาหลีใต้</option><option value="อิหร่าน">อิหร่าน</option><option value="ออสเตรเลีย">ออสเตรเลีย</option><option value="ซาอุดีอาระเบีย">ซาอุดีอาระเบีย</option>
+                </optgroup>
+                <optgroup label="แอฟริกา (CAF)">
+                    <option value="โมร็อกโก">โมร็อกโก</option><option value="เซเนกัล">เซเนกัล</option><option value="อียิปต์">อียิปต์</option><option value="ไนจีเรีย">ไนจีเรีย</option><option value="ตูนิเซีย">ตูนิเซีย</option>
+                </optgroup>
                 <optgroup label="โอเชียเนีย (OFC)">
                     <option value="นิวซีแลนด์">นิวซีแลนด์</option>
                 </optgroup>
@@ -247,7 +251,7 @@
         <h4 style="margin: 0 0 10px 0; color: #198754; font-size: 20px;">🎉 บันทึกผลสำเร็จ!</h4>
         <p style="font-size: 14px; margin: 0 0 15px 0; color: #495057;">กดปุ่มคัดลอกด้านล่างเพื่อส่งข้อมูลให้แอดมินทางแชทเพื่อยืนยันสิทธิ์ได้เลย</p>
         
-        <textarea id="resultText" style="width: 100%; height: 150px; padding: 10px; border: 1px solid #dee2e6; border-radius: 8px; font-family: monospace; resize: none; margin-bottom: 15px; box-sizing: border-box; font-size: 16px !important;" readonly></textarea>
+        <textarea id="resultText" style="width: 100%; height: 170px; padding: 10px; border: 1px solid #dee2e6; border-radius: 8px; font-family: monospace; resize: none; margin-bottom: 15px; box-sizing: border-box; font-size: 16px !important;" readonly></textarea>
         
         <button onclick="copyToClipboard()" class="submit-btn" style="width: 100%; padding: 12px; background-color: #28a745; color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; font-family: 'Kanit', sans-serif; margin-top: 0;">📋 คัดลอกข้อความ & ส่งเข้า LINE</button>
     </div>
@@ -257,20 +261,29 @@
     document.getElementById('predictionForm').addEventListener('submit', function(e) {
         e.preventDefault();
         
-        const SCRIPT_URL = "https://script.google.com/macros/s/AKfycby4BTPf0Shp94DQacljBBCwGLdIVc8xxgPMqP3KPJ-QDkdNHo3oj4U2rNqE12TAvilJ/exec";
+        const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzXc30TJrvAVBgDG4Xl2EkFSfL9VyPJKNr3NI14jB8WWGHR_sjjR-wnDj7AXWmCaxtyKA/exec";
         
         const name = document.getElementById('playerName').value;
         const contact = document.getElementById('playerContact').value;
-        const selectedTeam = document.getElementById('worldcup-team').value;
+        const team1 = document.getElementById('worldcup-team-1').value;
+        const team2 = document.getElementById('worldcup-team-2').value;
+        const team3 = document.getElementById('worldcup-team-3').value;
+        
+        if (team1 === team2 || team1 === team3 || team2 === team3) {
+            alert('❌ กรุณาเลือกประเทศที่เข้ารอบ 8 ทีมสุดท้ายให้ไม่ซ้ำกันครับ!');
+            return;
+        }
         
         const summaryText = `[ทายผลบอลโลก 2026]\n` +
                             `User: ${name}\n` +
                             `Line ID: ${contact}\n` +
                             `-------------------------\n` +
-                            `ทีมที่ทายว่าจะได้ 9 คะแนนเต็มรอบแบ่งกลุ่ม:\n` +
-                            `👉 [ ${selectedTeam} ] 🏆\n` +
+                            `3 ทีมที่ทายว่าจะเข้ารอบ 8 ทีมสุดท้าย:\n` +
+                            `1️⃣ [ ${team1} ]\n` +
+                            `2️⃣ [ ${team2} ]\n` +
+                            `3️⃣ [ ${team3} ] 🏆\n` +
                             `-------------------------\n` +
-                            `#กิจกรรมทายผลบอล2026`;
+                            `#กิจกรรมทายผลรอบ8ทีมสุดท้าย`;
         
         document.getElementById('resultText').value = summaryText;
         
@@ -282,7 +295,9 @@
         const formData = new FormData();
         formData.append("playerName", name);
         formData.append("playerContact", contact);
-        formData.append("worldcupTeam", selectedTeam);
+        formData.append("worldcupTeam1", team1);
+        formData.append("worldcupTeam2", team2);
+        formData.append("worldcupTeam3", team3);
 
         fetch(SCRIPT_URL, { method: 'POST', body: formData })
         .then(response => {
